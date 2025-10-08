@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Portfolio </title>
+    
+    <style>
+      
+        body {
+            font-family: sans-serif; 
+            background-color: #fdf6f0; 
+            color: #574f4f;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* --- Header / Hero Section --- */
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: #f2e1d8; /* Light peach */
+        }
+
+        .profile-picture {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%; /* Makes the image circular */
+            border: 4px solid #e4c3ad; /* Dusty rose border */
+        }
+
+        h1 {
+            margin: 10px 0 5px 0;
+            font-size: 2.5em;
+        }
+
+        header p {
+            font-size: 1.2em;
+            font-weight: 300;
+            margin-top: 0;
+        }
+        
+        /* --- Main Content --- */
+        main {
+            flex-grow: 1; /* Ensures main content takes up available space */
+            max-width: 800px;
+            width: 100%;
+            margin: 20px auto; /* Center the main content */
+            padding: 0 20px;
+        }
+
+        .card {
+            background-color: #ffffff; /* White background for cards */
+            border-radius: 8px;
+            padding: 25px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05); /* Subtle shadow */
+        }
+
+        h2 {
+            color: #8b7e74;
+            border-bottom: 2px solid #f2e1d8; /* Light peach underline */
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        /* --- Skills Section --- */
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap; /* Allows items to wrap to the next line */
+            gap: 10px; /* Space between skill badges */
+        }
+
+        .skill {
+            background-color: #e4c3ad; /* Dusty rose */
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            font-weight: 500;
+        }
+
+        /* --- Projects & Education Sections --- */
+        .project, .education-item {
+            margin-bottom: 15px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #f0f0f0; /* Light separator line */
+        }
+
+        .project:last-child, .education-item:last-child {
+            border-bottom: none; /* Remove line from the last item */
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        h3 {
+            margin: 0 0 5px 0;
+        }
+
+        /* --- Contact Section --- */
+        .contact-info a {
+            color: #574f4f;
+            text-decoration: none;
+            display: block; /* Each link on a new line */
+            margin-bottom: 10px;
+            font-weight: 500;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        /* --- Footer --- */
+        footer {
+            text-align: center;
+            padding: 25px;
+            background-color: #f2e1d8; /* Light peach */
+            margin-top: 30px;
+        }
+
+        footer p {
+            margin: 0;
+            font-size: 0.9em;
+            color: #a49e9e; /* Soft gray */
+        }
+
+        /* --- Responsive Design for smaller screens --- */
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2em;
+            }
+            
+            header {
+                padding: 30px 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="https://via.placeholder.com/150" alt="Profile Picture" class="profile-picture">
+        <h1>Dayana Pinniboyina</h1>
+        <p>Student</p>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>About Me</h2>
+            <p>
+                I am a student passionate about learning new skills and gaining hands-on experience in programming.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>Skills</h2>
+            <div class="skills-container">
+                <div class="skill">HTML</div>
+                <div class="skill">CSS</div>
+                <div class="skill">JavaScript</div>
+                <div class="skill">SQL</div>
+                <div class="skill">PostgreSQL</div>
+                <div class="skill">Python</div>
+                <div class="skill">Java</div>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Projects</h2>
+            <div class="project">
+                <h3>Real Estate Management Database (SQL)</h3>
+                <p>Designed and implemented a database system to manage property listings, client details, and transactions. Optimized queries for efficiency.</p>
+            </div>
+            <div class="project">
+                <h3>Smart Health Monitoring System (IoT)</h3>
+                <p>Developed an IoT-based system to track vital health parameters like heart rate and temperature in real-time for continuous monitoring.</p>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Education</h2>
+            <div class="education-item">
+                <h3>B.Tech, Cybersecurity (3rd Year)</h3>
+                <p>Mohan Babu University</p>
+            </div>
+            <div class="education-item">
+                <h3>High School (Intermediate)</h3>
+                <p>Narayana Jr. College</p>
+            </div>
+            <div class="education-item">
+                <h3>10th Grade</h3>
+                <p>KKR Gowtham School</p>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Contact</h2>
+            <div class="contact-info">
+                <a href="https://github.com/dayanapinniboyina" target="_blank">GitHub</a>
+                <a href="https://www.linkedin.com/in/dayana-pinniboyina-a07a3932a" target="_blank">LinkedIn</a>
+                <a href="mailto:dayanapinniboyina@gmail.com">Email</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Pinniboyina Dayana</p>
+    </footer>
+
+</body>
+</html>

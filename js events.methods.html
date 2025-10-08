@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Form Example</title>
+</head>
+<body>
+
+  <h2>Enter Your Username</h2>
+
+  <input type="text" id="username" placeholder="Type username">
+  <button onclick="checkName()">Submit</button>
+
+  <p id="message"></p>
+
+  <script>
+    function checkName() {
+      let name = document.getElementById("username").value; // get value
+
+      if (name === "") {
+        document.getElementById("message").innerHTML = "❌ Username cannot be empty!";
+      } else {
+        document.getElementById("message").innerHTML = "✅ Hello, " + name;
+      }
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Responsive Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    .box {
+      background: lightblue;
+      padding: 30px;
+      margin: 10px;
+    }
+
+    /* Media Query for small screens */
+    @media screen and (max-width: 600px) {
+      .box {
+        background: lightcoral;
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>My Responsive Page</h1>
+  <div class="box">This box changes style on small screens!</div>
+</body>
+</html>

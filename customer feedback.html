@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>College Feedback Form</title>
+</head>
+<body>
+
+  <h2>College Feedback Form</h2>
+  <form>
+
+    <label>Name:</label>
+    <input type="text" name="name"><br><br>
+
+    <label>Email:</label>
+    <input type="email" name="email"><br><br>
+
+    <label>Year of Study:</label><br>
+    <input type="radio" name="year" value="1st"> 1st Year<br>
+    <input type="radio" name="year" value="2nd"> 2nd Year<br>
+    <input type="radio" name="year" value="3rd"> 3rd Year<br>
+    <input type="radio" name="year" value="4th"> 4th Year<br><br>
+
+    <label>Teaching Quality:</label>
+    <select name="teaching">
+      <option>Excellent</option>
+      <option>Good</option>
+      <option>Average</option>
+      <option>Poor</option>
+    </select><br><br>
+
+    <label>Campus Facilities:</label>
+    <select name="facilities">
+      <option>Excellent</option>
+      <option>Good</option>
+      <option>Average</option>
+      <option>Poor</option>
+    </select><br><br>
+
+
+    <label>Areas to Improve:</label><br>
+    <input type="checkbox" name="improve" value="Library"> Library<br>
+    <input type="checkbox" name="improve" value="Canteen"> Canteen<br>
+    <input type="checkbox" name="improve" value="Hostel"> Hostel<br>
+    <input type="checkbox" name="improve" value="Labs"> Labs<br>
+    <input type="checkbox" name="improve" value="Sports"> Sports<br><br>
+
+    <label>Comments:</label><br>
+    <textarea name="comments" rows="4" cols="40"></textarea><br><br>
+
+    <input type="submit" value="Submit">
+
+  </form>
+
+</body>
+</html>

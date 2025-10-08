@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Survey Form</title>
+  <style>
+    body { 
+      font-family: Arial, sans-serif; 
+      background: #f4f4f4; 
+      padding: 20px; 
+    }
+    .container { 
+      max-width: 600px; 
+      margin: auto; 
+      background: #fff; 
+      padding: 20px; 
+      border-radius: 8px; 
+      box-shadow: 0 0 10px ; 
+    }
+    h1 { 
+      text-align: center; 
+    }
+    label { 
+      display: block; 
+      margin-top: 10px;
+       font-weight: bold; 
+     }
+    textarea, input[type="text"], input[type="email"] { 
+      width: 100%; 
+      padding: 8px;
+       border-radius: 5px; 
+      border: 1px solid #ccc; 
+      margin-top: 5px; 
+    }
+    button { 
+      margin-top: 15px; 
+      padding: 10px 20px; 
+      border: none; 
+      background: #007BFF; 
+      color: white;
+       border-radius: 5px; 
+       cursor: pointer; 
+     }
+    button:hover {
+     background: #0056b3; 
+   }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Survey Form</h1>
+    <form>
+
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label>Which year are you studying in?</label>
+      <input type="radio" id="first" name="year" value="1st Year">
+      <label for="first">1st Year</label><br>
+      <input type="radio" id="second" name="year" value="2nd Year">
+      <label for="second">2nd Year</label><br>
+      <input type="radio" id="third" name="year" value="3rd Year">
+      <label for="third">3rd Year</label><br>
+      <input type="radio" id="fourth" name="year" value="4th Year">
+      <label for="fourth">4th Year</label>
+
+      <label>Which services are you interested in?</label>
+      <input type="checkbox" id="web" name="services" value="Web Development">
+      <label for="web">Web Development</label><br>
+      <input type="checkbox" id="app" name="services" value="App Development">
+      <label for="app">App Development</label><br>
+      <input type="checkbox" id="ml" name="services" value="Machine Learning">
+      <label for="ml">Machine Learning</label><br>
+      <input type="checkbox" id="cyber" name="services" value="Cybersecurity">
+      <label for="cyber">Cybersecurity</label>
+
+      <label for="feedback">Your Feedback:</label>
+      <textarea id="feedback" name="feedback" rows="4" placeholder="Write your feedback here..."></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+
+</body>
+</html>
